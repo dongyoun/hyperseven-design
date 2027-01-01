@@ -2,7 +2,7 @@
 
 Page layout, drawing and photo editing in one app and one document, for Windows and macOS. The same document opens from the command line and an MCP server, on Windows, macOS and Linux, so an AI agent can build a poster or a book that you go on editing by hand.
 
-**[Product page](https://hypersevenlabs.com/en/design)** · **[Download](https://github.com/dongyoun/hyperseven-design/releases/latest)** · **[Guide for AI agents](https://hypersevenlabs.com/design/agents.md)** · [한국어](https://hypersevenlabs.com/design) · [日本語](https://hypersevenlabs.com/ja/design)
+**[Product page](https://hypersevenlabs.com/en/design)** · **[Download](https://github.com/dongyoun/hyperseven-design/releases/latest)** · **[Guide for AI agents](https://hypersevenlabs.com/design/agents.md)** · [日本語](https://hypersevenlabs.com/ja/design) · [한국어](https://hypersevenlabs.com/ko/design)
 
 ![A brochure open in HyperSeven Design](images/pages.webp)
 
@@ -24,7 +24,7 @@ Page layout, drawing and photo editing in one app and one document, for Windows 
 | `hyperseven-design-<version>-linux-arm64.tar.gz` | Linux arm64. Command line and MCP server, no app window |
 | `SHA256SUMS.txt` | Checksums |
 
-The interface is in Korean and English. If “Windows protected your PC” appears, choose More info > Run anyway. Opening HEIC, AVIF and camera RAW files, subject selection, reading text in pictures and spell checking work on macOS.
+The interface is in English, Japanese and Korean. If “Windows protected your PC” appears, choose More info > Run anyway. Opening HEIC, AVIF and camera RAW files, subject selection, reading text in pictures and spell checking work on macOS.
 
 ## For AI agents
 
@@ -59,4 +59,4 @@ File formats and product names belong to their owners. HyperSeven Labs is not af
 
 Problems and ideas: [Issues](https://github.com/dongyoun/hyperseven-design/issues) or hypersevenlabs@gmail.com
 
-© 2026 HyperSeven Labs
+© 2026–2027 HyperSeven Labs
